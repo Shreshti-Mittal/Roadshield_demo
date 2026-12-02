@@ -1,0 +1,6 @@
+State,City,Year,Total_Accidents,Persons_Killed,Persons_Injured,Two_Wheelers_Involved,Pedestrians_Killed,Fatality_Rate,Injury_Rate
+Uttar Pradesh,Agra,2017,1021,562,785,412,89,0.55,0.769
+Uttar Pradesh,Agra,2018,1084,590,810,456,95,0.544,0.747
+Uttar Pradesh,Agra,2019,1012,574,755,430,87,0.567,0.746
+Uttar Pradesh,Agra,2020,856,498,620,380,72,0.582,0.724
+Uttar Pradesh,Agra,2021,942,524,680,410,81,0.556,0.722

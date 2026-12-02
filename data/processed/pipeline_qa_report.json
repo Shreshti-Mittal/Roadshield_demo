@@ -1,0 +1,28 @@
+{
+  "total_segments": 124569,
+  "urban_pilot_segments": 98319,
+  "urban_bbox": {
+    "min_x": 77.9,
+    "max_x": 78.12,
+    "min_y": 27.1,
+    "max_y": 27.26
+  },
+  "mean_risk_score": 3.518,
+  "mean_data_completeness": 0.298,
+  "risk_tier_distribution_all": {
+    "High estimated risk": 1789,
+    "Medium estimated risk": 8870,
+    "Low estimated risk": 113910
+  },
+  "risk_tier_distribution_urban": {
+    "High estimated risk": 1038,
+    "Low estimated risk": 92308,
+    "Medium estimated risk": 4973
+  },
+  "thresholds": {
+    "low_max": 3.49,
+    "medium_max": 6.49
+  },
+  "source_file": "data\\processed\\agra_road_segments.gpkg",
+  "output_file": "data\\processed\\agra_road_segments_enriched.sqlite"
+}
